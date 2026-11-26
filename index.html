@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Wincet Chrystian</title>
+
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- link css dan js -->
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Header dan Navigasi -->
+    <header>
+        <div class="container nav-container">
+            <a href="#hero" class="nav-brand">Wincet Chrystian</a>
+            
+            <div class="nav-right">
+                <nav aria-label="Navigasi Utama">
+                    <ul class="nav-links">
+                        <li><a href="#about" class="nav-link">Tentang</a></li>
+                        <li><a href="#skill" class="nav-link">Kemampuan</a></li>
+                        <li><a href="#project" class="nav-link">Proyek</a></li>
+                        <li><a href="#study" class="nav-link">Pendidikan</a></li>
+                        <li><a href="#sertifikat" class="nav-link">Sertifikat</a></li>
+                        <li><a href="#contact" class="nav-link">Kontak</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Tombol light dan dark mode -->
+                <button id="themeToggle" class="theme-toggle" type="button" aria-label="Ganti tema mode">
+                    <!-- Icon Matahari -->
+                    <svg class="theme-icon-light" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                    <!-- Icon Bulan -->
+                    <svg class="theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Bagian Hero -->
+        <section id="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <span class="hero-tag">Web Developer Portfolio</span>
+                    <h1 class="hero-title">Halo, Saya Wincet Chrystian</h1>
+                    <p class="hero-description">
+                        Seorang Web Developer yang bersemangat dalam membangun antarmuka web modern, cepat, fungsional, dan aksesibel.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#project" class="btn btn-primary">Lihat Karya</a>
+                        <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Tentang Saya -->
+        <section id="about">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Tentang Saya</h2>
+                    <p class="section-subtitle">Perjalanan dan dedikasi saya di dunia rekayasa web</p>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>
+                            Halo! Saya adalah seorang Web Developer yang bersemangat dalam menciptakan solusi digital yang inovatif dan user-friendly. 
+                            Bagi saya, web bukan sekadar deretan kode di layar, melainkan jembatan komunikasi dan pemecahan masalah nyata.
+                        </p>
+                        <p>
+                            Kenapa saya menjadi web developer? Semuanya bermula dari rasa penasaran masa kecil saat melihat layar komputer yang penuh dengan teks dan tombol interaktif. 
+                            Masa pandemi COVID-19 memberi saya ruang untuk mendalami minat lama tersebut dari nol—mengubah waktu luang menjadi baris-baris kode, membedah struktur antarmuka, dan terus mengasah kompetensi hingga kini.
+                        </p>
+                    </div>
+                    <div class="about-image-wrapper">
+                        <img class="about-image" src="Asset/About/Foto_Muka.jpeg" alt="Foto profil Wincet Chrystian" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Kemampuan -->
+        <section id="skill">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Kemampuan</h2>
+                    <p class="section-subtitle">Teknologi dan keahlian inti yang saya kuasai</p>
+                </div>
+                <ul class="skills-grid">
+                    <li class="skill-card">
+                        <h3>HTML</h3>
+                        <p>Membangun kerangka web standar yang terstruktur, SEO-friendly, dan ramah pembaca layar (screen reader).</p>
+                    </li>
+                    <li class="skill-card">
+                        <h3>CSS</h3>
+                        <p>Menguasai Flexbox, CSS Grid, CSS Variables, dan animasi halus untuk tampilan lintas perangkat.</p>
+                    </li>
+                    <li class="skill-card">
+                        <h3>JavaScript</h3>
+                        <p>Membuat web interaktif, manipulasi DOM dinamis, konsumsi REST API, dan manajemen state tanpa dependensi besar.</p>
+                    </li>
+                    <li class="skill-card">
+                        <h3>PHP</h3>
+                        <p>Memahami dasar arsitektur backend, dan penanganan alur formulir web.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- bagian project (pagenation) -->
+        <section id="project">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Proyek Pilihan</h2>
+                    <p class="section-subtitle">Koleksi karya web dan aplikasi yang telah saya selesaikan</p>
+                </div>
+
+                <!-- Kontainer Filter kategori -->
+                <div id="projectFilter" class="filter-container" role="toolbar" aria-label="Filter kategori proyek"></div>
+
+                <!-- Kontainer Grid Kartu Proyek -->
+                <div id="projectGrid" class="cards-grid" aria-live="polite"></div>
+
+                <!-- Navigasi Halaman Proyek -->
+                <nav id="projectPagination" class="pagination" aria-label="Navigasi halaman proyek"></nav>
+            </div>
+        </section>
+
+        <!-- Bagian Pendidikan -->
+        <section id="study">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Pendidikan & Pelatihan</h2>
+                    <p class="section-subtitle">Jejak pendidikan formal dan bootcamp</p>
+                </div>
+                <ul class="study-list">
+                    <li class="study-item">
+                        <h3>SMK Plus Pelita Nusantara</h3>
+                        <span>Rekayasa Perangkat Lunak (RPL)</span>
+                    </li>
+                    <li class="study-item">
+                        <h3>Skilvul</h3>
+                        <span>Front-End and back-end Web Development </span>
+                    </li>
+                    <li class="study-item">
+                        <h3>Dicoding Academy</h3>
+                        <span>Alur Belajar Pengembang Web Profesional</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Bagian Sertifikat (pagenation) -->
+        <section id="sertifikat">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Sertifikat</h2>
+                    <p class="section-subtitle">Bukti kompetensi dan keikutsertaan program profesional</p>
+                </div>
+
+                <!-- Kontainer Grid Kartu Sertifikat -->
+                <div id="certGrid" class="cards-grid" aria-live="polite"></div>
+
+                <!-- Navigasi Halaman Sertifikat -->
+                <nav id="certPagination" class="pagination" aria-label="Navigasi halaman sertifikat"></nav>
+            </div>
+        </section>
+
+        <!-- Bagian Kontak -->
+        <section id="contact">
+            <div class="container">
+                <div class="contact-box">
+                    <h2 class="section-title" style="margin-bottom: 12px;">Mari Terhubung</h2>
+                    <p>
+                        yuk saling terhubung :D
+                    </p>
+                    <div style="display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
+                        <a href="mailto:chrystians329@gmail.com" class="btn btn-primary">Kirim Email</a>
+                        <a href="https://github.com/chrystians329" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Kunjungi GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p class="footer-text">&copy; 2026 Wincet Chrystian.</p>
+        </div>
+    </footer>  
+
+    <!-- Modal Project dan sertifikat (deatil informasi yagy) -->
+    <div id="detailModal" class="modal" role="dialog" aria-modal="true" aria-hidden="true" tabindex="-1">
+        <div class="modal-backdrop" data-close-modal></div>
+        <div class="modal-dialog">
+            <!-- Tombol Tutup (X) -->
+            <button class="modal-close" data-close-modal aria-label="Tutup jendela detail">&times;</button>
+            
+            <!-- Tombol Navigasi kiri dan kanan antar item (sertifikat dan project) -->
+            <button class="modal-nav modal-nav-prev" id="modalPrevBtn" aria-label="Item sebelumnya">&#8249;</button>
+            <button class="modal-nav modal-nav-next" id="modalNextBtn" aria-label="Item berikutnya">&#8250;</button>
+            
+            <!-- Wadah Konten Dinamis yang di-render JS -->
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+</body>
+</html>
